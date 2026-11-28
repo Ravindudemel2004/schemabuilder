@@ -70,14 +70,14 @@ export default function FieldItem({
           onChange={set('name')}
           placeholder="fieldName"
           aria-label={`Name of field ${index + 1}`}
-          className={`${inputCls} min-w-[200px] flex-1 font-mono`}
+          className={`${inputCls} min-w-[150px] flex-1 font-mono`}
         />
 
         <select
           value={field.type}
           onChange={set('type')}
           aria-label={`Data type of field ${index + 1}`}
-          className={`${inputCls} w-[72px] shrink-0 cursor-pointer px-2`}
+          className={`${inputCls} w-[60px] shrink-0 cursor-pointer px-2`}
         >
           {DATA_TYPES.map((type) => (
             <option key={type} value={type}>
