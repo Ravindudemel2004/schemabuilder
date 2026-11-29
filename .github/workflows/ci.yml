@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ visual-mongodb-schema-builder-4c549 ]
   pull_request:
-    branches: [ main, master ]
+    branches: [ visual-mongodb-schema-builder-4c549 ]
 
 jobs:
   build-and-test:
