@@ -8,7 +8,7 @@ const nextId = () => `field-${Date.now()}-${idCounter++}`
 
 const createField = (overrides = {}) => ({
   id: nextId(),
-  name: '',
+  name: 'fieldName',
   type: 'String',
   required: false,
   unique: false,

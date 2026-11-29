@@ -5,3 +5,8 @@ Dockerfile
 .vscode
 .vercel
 .env*
+scripts/
+.github/
+.git
+*.md
+.kilo
