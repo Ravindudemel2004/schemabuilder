@@ -77,7 +77,7 @@ export default function FieldItem({
           value={field.type}
           onChange={set('type')}
           aria-label={`Data type of field ${index + 1}`}
-          className={`${inputCls} w-[60px] shrink-0 cursor-pointer px-2`}
+          className={`${inputCls} w-[40px] shrink-0 cursor-pointer px-2`}
         >
           {DATA_TYPES.map((type) => (
             <option key={type} value={type}>
