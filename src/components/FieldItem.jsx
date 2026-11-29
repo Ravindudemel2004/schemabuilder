@@ -70,7 +70,7 @@ export default function FieldItem({
           onChange={set('name')}
           placeholder="fieldName"
           aria-label={`Name of field ${index + 1}`}
-          className={`${inputCls} min-w-[10px] flex-1 font-mono`}
+          className={`${inputCls} min-w-[150px] flex-1 font-mono`}
         />
 
         <select
